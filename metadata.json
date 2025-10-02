@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Document Styler",
+  "description": "An application that takes a Word document, analyzes its content, and reformats it into a professionally designed template using AI-powered suggestions. Users can choose from various templates, and an admin can add new ones. The final document can be exported as a PDF or Word file.",
+  "requestFramePermissions": []
+}
